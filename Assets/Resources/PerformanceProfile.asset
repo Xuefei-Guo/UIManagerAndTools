@@ -1,0 +1,134 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: acf0ed6943a624787b91079612d01f7d, type: 3}
+  m_Name: PerformanceProfile
+  m_EditorClassIdentifier: 
+  profiles:
+  - name: iOS Ultra 120
+    priority: 200
+    rule:
+      minSystemMemoryMB: 6000
+      minGraphicsMemoryMB: 2000
+      minProcessorCount: 6
+      minProcessorFrequencyMHz: 2200
+      minScreenShortSide: 1080
+      osContains:
+      - iOS
+      deviceModelContains: []
+    settings:
+      qualityLevel: 1
+      vSyncCount: 0
+      targetFrameRate: 120
+      overrideFixedDeltaTime: 0
+      fixedDeltaTime: 0.02
+      useDynamicResolution: 0
+      renderScale: 1
+  - name: Android Ultra 120
+    priority: 180
+    rule:
+      minSystemMemoryMB: 7000
+      minGraphicsMemoryMB: 3000
+      minProcessorCount: 8
+      minProcessorFrequencyMHz: 2400
+      minScreenShortSide: 1080
+      osContains:
+      - Android
+      deviceModelContains: []
+    settings:
+      qualityLevel: 1
+      vSyncCount: 0
+      targetFrameRate: 120
+      overrideFixedDeltaTime: 0
+      fixedDeltaTime: 0.02
+      useDynamicResolution: 0
+      renderScale: 1
+  - name: High 60
+    priority: 150
+    rule:
+      minSystemMemoryMB: 6000
+      minGraphicsMemoryMB: 2000
+      minProcessorCount: 6
+      minProcessorFrequencyMHz: 2000
+      minScreenShortSide: 1080
+      osContains: []
+      deviceModelContains: []
+    settings:
+      qualityLevel: 0
+      vSyncCount: 0
+      targetFrameRate: 60
+      overrideFixedDeltaTime: 0
+      fixedDeltaTime: 0.02
+      useDynamicResolution: 0
+      renderScale: 1
+  - name: Balanced HiRes 60 (0.9x)
+    priority: 120
+    rule:
+      minSystemMemoryMB: 3500
+      minGraphicsMemoryMB: 1000
+      minProcessorCount: 4
+      minProcessorFrequencyMHz: 1600
+      minScreenShortSide: 1440
+      osContains: []
+      deviceModelContains: []
+    settings:
+      qualityLevel: 0
+      vSyncCount: 0
+      targetFrameRate: 60
+      overrideFixedDeltaTime: 0
+      fixedDeltaTime: 0.02
+      useDynamicResolution: 1
+      renderScale: 0.9
+  - name: Medium 60
+    priority: 100
+    rule:
+      minSystemMemoryMB: 3500
+      minGraphicsMemoryMB: 1000
+      minProcessorCount: 4
+      minProcessorFrequencyMHz: 1600
+      minScreenShortSide: 720
+      osContains: []
+      deviceModelContains: []
+    settings:
+      qualityLevel: 0
+      vSyncCount: 0
+      targetFrameRate: 60
+      overrideFixedDeltaTime: 0
+      fixedDeltaTime: 0.02
+      useDynamicResolution: 0
+      renderScale: 1
+  - name: Android Low 30 (0.85x)
+    priority: 80
+    rule:
+      minSystemMemoryMB: 2000
+      minGraphicsMemoryMB: 0
+      minProcessorCount: 4
+      minProcessorFrequencyMHz: 0
+      minScreenShortSide: 720
+      osContains:
+      - Android
+      deviceModelContains: []
+    settings:
+      qualityLevel: 0
+      vSyncCount: 0
+      targetFrameRate: 30
+      overrideFixedDeltaTime: 0
+      fixedDeltaTime: 0.02
+      useDynamicResolution: 1
+      renderScale: 0.85
+  defaultSettings:
+    qualityLevel: 0
+    vSyncCount: 0
+    targetFrameRate: 30
+    overrideFixedDeltaTime: 0
+    fixedDeltaTime: 0.02
+    useDynamicResolution: 0
+    renderScale: 1
